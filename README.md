@@ -4,6 +4,11 @@
 
 ## Free and Open-Source Software (FOSS) Contributions
 
+#### Basilisk | Autonomous Vehicle System Lab UC Boulder: Astrodynamics simulation framework
+
+- Collaboratively implemented documentation, clarity, software quality, and build system improvements ([all PRs](https://github.com/AVSLab/basilisk/pulls?q=is%3Apr+state%3Aclosed+author%3Ajfdev001+review%3Aapproved))
+- Actively raised issues to conform with contribution workflow followed by associated PRs ([all issues](https://github.com/AVSLab/basilisk/issues?q=is%3Aissue+%28state%3Aopen+OR+state%3Aclosed%29+author%3Ajfdev001))
+
 #### FTorch | University of Cambridge: One of the most widely-used Fortran/PyTorch interoperability libraries
 
 - Designed and deployed GitHub Actions CI/CD pipelines for Intel oneAPI and GCC toolchains, expanding multi-compiler support and improving cross-platform build reliability ([PRs](https://github.com/Cambridge-ICCS/FTorch/pulls?q=is%3Apr+author%3Ajfdev001+is%3Aclosed+438+449)).
