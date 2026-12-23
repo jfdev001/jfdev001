@@ -17,8 +17,8 @@ Many books have influenced me technically, but these are a few that were particu
 
 #### Basilisk | Autonomous Vehicle System Lab UC Boulder: Astrodynamics simulation framework
 
-- Collaboratively implemented documentation, clarity, software quality, and build system improvements ([all PRs](https://github.com/AVSLab/basilisk/pulls?q=is%3Apr+state%3Amerged+author%3Ajfdev001+review%3Aapproved))
-- Actively raised issues to conform with contribution workflow followed by associated PRs ([all issues](https://github.com/AVSLab/basilisk/issues?q=is%3Aissue+%28state%3Aopen+OR+state%3Amerged%29+author%3Ajfdev001))
+- Collaboratively implemented documentation, clarity, software quality, and build system improvements ([all PRs](https://github.com/AVSLab/basilisk/pulls?q=is%3Apr+state%3Amerged+author%3Ajfdev001+review%3Aapproved)).
+- Actively raised issues to conform with contribution workflow followed by associated PRs ([all issues](https://github.com/AVSLab/basilisk/issues?q=is%3Aissue+%28state%3Aopen+OR+state%3Amerged%29+author%3Ajfdev001)).
 
 #### FTorch | University of Cambridge: One of the most widely-used Fortran/PyTorch interoperability libraries
 
