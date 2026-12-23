@@ -6,7 +6,7 @@ Software engineer with a background in computer + computational science and an i
 > 
 > Dr. Salvador Barbosa in the context of a Data Structures and Algorithms Course
 
-Many books have influenced me technically, but these are few that were particularly impactful:
+Many books have influenced me technically, but these are a few that were particularly impactful:
 * The Linux Programming Interface (Kerrisk 2010)
 * Effective C: An Introduction to Professional C Programming (Seacord 2024)
 * Parallel and High Performance Computing (Robey 2021)
