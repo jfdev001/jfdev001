@@ -2,7 +2,7 @@
 
 Software engineer with a background in computer + computational science and an interest in systems programming, scientific computing, and open-source software. Avid reader and learner.
 
-> "No one was born knowing this stuff. Take your time, and never stop learning."
+> "No one is born knowing this stuff. Take your time, and never stop learning."
 > 
 > Dr. Salvador Barbosa in the context of a Data Structures and Algorithms Course
 
