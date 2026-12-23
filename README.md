@@ -4,7 +4,7 @@ Software engineer with a background in computer + computational science and an i
 
 > "No one is born knowing this stuff. Take your time, and never stop learning."
 > 
-> Dr. Salvador Barbosa in the context of a Data Structures and Algorithms Course
+> Dr. Salvador Barbosa in the context of a Data Structures and Algorithms Course (2020)
 
 Many books have influenced me technically, but these are a few that were particularly impactful:
 * The Linux Programming Interface (Kerrisk 2010)
